@@ -1,0 +1,153 @@
+2025-09-06 12:38:39 - Fetching paged courses with optional search filter
+2025-09-06 12:40:53 - Fetching paged courses with optional search filter
+2025-09-06 12:56:31 - Fetching paged courses with optional search filter
+2025-09-06 12:56:48 - Fetching course by Id: 1 with students
+2025-09-06 13:19:48 - Creating new course: DSA
+2025-09-06 13:31:00 - Updating course with Id: 6
+2025-09-06 13:37:51 - Attempting to delete course with Id: 6
+2025-09-06 13:37:53 - Course with Id 6 deleted successfully
+2025-09-06 13:38:36 - Attempting to delete course with Id: 35
+2025-09-06 13:38:36 - Course with Id 35 not found
+2025-09-06 15:22:33 - GetPagedStudentsAsync called
+2025-09-06 15:29:12 - GetPagedStudentsAsync called
+2025-09-06 15:49:20 - Fetching paged courses with optional search filter
+2025-09-06 15:51:19 - Fetching paged courses with optional search filter
+2025-09-06 15:51:59 - Fetching course by Id: 1 with students
+2025-09-06 15:57:24 - Fetching paged courses with optional search filter
+2025-09-06 15:58:00 - Fetching course by Id: 1 with students
+2025-09-06 15:58:21 - GetPagedStudentsAsync called
+2025-09-06 16:04:56 - GetStudentWithCourseAsync 101
+2025-09-06 16:33:30 - CreateAsync student string
+2025-09-06 16:37:06 - GetPagedStudentsAsync called
+2025-09-06 16:45:30 - GetPagedStudentsAsync called
+2025-09-06 16:45:51 - UpdateAsync student 109
+2025-09-06 16:46:36 - UpdateAsync student 109
+2025-09-06 16:48:38 - CreateAsync student user@example.com
+2025-09-06 17:10:31 - UpdateAsync student 109
+2025-09-06 17:11:03 - UpdateAsync student 109
+2025-09-06 17:11:15 - UpdateAsync student 109
+2025-09-06 17:11:36 - UpdateAsync student 109
+2025-09-06 17:12:46 - CreateAsync student user@example.com
+2025-09-06 17:18:08 - CreateAsync student user@example.com
+2025-09-06 17:24:48 - CreateAsync student user@example2.com
+2025-09-06 17:25:13 - UpdateAsync student 113
+2025-09-06 17:26:27 - UpdateAsync student 113
+2025-09-06 17:26:50 - GetPagedStudentsAsync called
+2025-09-06 17:38:38 - GetPagedStudentsAsync called
+2025-09-06 17:38:58 - GetPagedStudentsAsync called
+2025-09-06 17:38:58 - Filtering students by 'Brown'
+2025-09-06 17:39:11 - GetPagedStudentsAsync called
+2025-09-06 17:39:11 - Filtering students by 'Charlie'
+2025-09-06 17:39:43 - Deleting student with Id 113, HardDelete = True
+2025-09-06 17:39:43 - Student 113 hard-deleted from DB
+2025-09-06 17:39:44 - Saving changes to the database via UnitOfWork
+2025-09-06 17:47:16 - Fetching paged courses with optional search filter
+2025-09-06 18:01:13 - Fetching paged courses with optional search filter
+2025-09-06 18:05:43 - Fetching paged courses with optional search filter
+2025-09-06 18:06:01 - GetPagedStudentsAsync called
+2025-09-06 18:35:21 - EnrollStudentsAsync called for CourseId=1
+2025-09-06 18:35:24 - EnrollStudentsAsync succeeded: 1 students enrolled into Course 1
+2025-09-06 18:35:24 - Saving changes to the database via UnitOfWork
+2025-09-06 18:35:37 - EnrollStudentsAsync called for CourseId=1
+2025-09-06 18:35:37 - EnrollStudentsAsync succeeded: 1 students enrolled into Course 1
+2025-09-06 18:35:37 - Saving changes to the database via UnitOfWork
+2025-09-06 18:50:00 - Saving changes to the database via UnitOfWork
+2025-09-06 18:51:22 - Saving changes to the database via UnitOfWork
+2025-09-06 18:52:04 - Deleting student with Id 115, HardDelete = True
+2025-09-06 18:52:04 - Student 115 hard-deleted from DB
+2025-09-06 18:52:04 - Saving changes to the database via UnitOfWork
+2025-09-06 18:52:16 - Deleting student with Id 115, HardDelete = False
+2025-09-06 18:52:16 - Saving changes to the database via UnitOfWork
+2025-09-06 18:52:29 - Deleting student with Id 103, HardDelete = False
+2025-09-06 18:52:29 - Student 103 soft-deleted
+2025-09-06 18:52:29 - Saving changes to the database via UnitOfWork
+2025-09-06 18:52:40 - Deleting student with Id 103, HardDelete = True
+2025-09-06 18:52:40 - Saving changes to the database via UnitOfWork
+2025-09-06 18:52:59 - Deleting student with Id 103, HardDelete = False
+2025-09-06 18:52:59 - Saving changes to the database via UnitOfWork
+2025-09-06 18:53:07 - Deleting student with Id 105, HardDelete = False
+2025-09-06 18:53:07 - Student 105 soft-deleted
+2025-09-06 18:53:07 - Saving changes to the database via UnitOfWork
+2025-09-06 18:53:14 - Deleting student with Id 105, HardDelete = True
+2025-09-06 18:53:14 - Saving changes to the database via UnitOfWork
+2025-09-06 18:53:15 - Deleting student with Id 105, HardDelete = True
+2025-09-06 18:53:15 - Saving changes to the database via UnitOfWork
+2025-09-06 18:53:29 - GetPagedStudentsAsync called
+2025-09-06 19:00:02 - GetPagedStudentsAsync called
+2025-09-06 19:00:37 - Deleting student with Id 101, HardDelete = False
+2025-09-06 19:00:37 - Student 101 soft-deleted
+2025-09-06 19:00:37 - Saving changes to the database via UnitOfWork
+2025-09-06 19:00:54 - GetPagedStudentsAsync called
+2025-09-06 19:01:34 - Deleting student with Id 101, HardDelete = False
+2025-09-06 19:01:34 - Saving changes to the database via UnitOfWork
+2025-09-06 19:04:40 - Deleting student with Id 102, HardDelete = False
+2025-09-06 19:04:43 - Saving changes to the database via UnitOfWork
+2025-09-06 19:04:55 - GetPagedStudentsAsync called
+2025-09-06 19:14:55 - Deleting student with Id 107, HardDelete = False
+2025-09-06 19:14:58 - Saving changes to the database via UnitOfWork
+2025-09-06 19:15:12 - GetPagedStudentsAsync called
+2025-09-06 19:19:18 - GetPagedStudentsAsync called
+2025-09-06 19:19:44 - Deleting student with Id 101, HardDelete = True
+2025-09-06 19:19:45 - Saving changes to the database via UnitOfWork
+2025-09-06 19:20:15 - GetPagedStudentsAsync called
+2025-09-06 19:20:34 - Deleting student with Id 103, HardDelete = False
+2025-09-06 19:20:34 - Saving changes to the database via UnitOfWork
+2025-09-06 19:20:49 - Deleting student with Id 103, HardDelete = False
+2025-09-06 19:20:49 - Saving changes to the database via UnitOfWork
+2025-09-06 19:21:59 - Deleting student with Id 103, HardDelete = False
+2025-09-06 19:22:02 - Saving changes to the database via UnitOfWork
+2025-09-06 19:25:41 - Deleting student with Id 103, HardDelete = False
+2025-09-06 19:25:43 - Saving changes to the database via UnitOfWork
+2025-09-06 19:25:50 - Deleting student with Id 103, HardDelete = False
+2025-09-06 19:25:50 - Saving changes to the database via UnitOfWork
+2025-09-06 19:25:55 - Deleting student with Id 103, HardDelete = False
+2025-09-06 19:25:55 - Saving changes to the database via UnitOfWork
+2025-09-06 19:26:05 - Deleting student with Id 102, HardDelete = False
+2025-09-06 19:26:05 - Saving changes to the database via UnitOfWork
+2025-09-06 19:26:10 - Deleting student with Id 102, HardDelete = False
+2025-09-06 19:26:10 - Saving changes to the database via UnitOfWork
+2025-09-06 19:26:21 - GetPagedStudentsAsync called
+2025-09-06 19:26:35 - Deleting student with Id 102, HardDelete = True
+2025-09-06 19:26:35 - Saving changes to the database via UnitOfWork
+2025-09-06 19:26:44 - GetPagedStudentsAsync called
+2025-09-07 12:00:09 - Fetching paged courses with optional search filter
+2025-09-07 12:03:34 - Fetching paged courses with optional search filter
+2025-09-07 12:03:51 - Fetching paged courses with optional search filter
+2025-09-07 12:04:14 - Fetching paged courses with optional search filter
+2025-09-07 12:04:14 - Filtering courses with search term: Charli
+2025-09-07 12:04:28 - Fetching paged courses with optional search filter
+2025-09-07 12:04:28 - Filtering courses with search term: Charli
+2025-09-07 12:04:34 - Fetching paged courses with optional search filter
+2025-09-07 12:04:34 - Filtering courses with search term: Charlie
+2025-09-07 12:04:51 - Fetching paged courses with optional search filter
+2025-09-07 12:04:51 - Filtering courses with search term: Charlie
+2025-09-07 12:05:20 - Fetching paged courses with optional search filter
+2025-09-07 12:05:20 - Filtering courses with search term: Computer Science
+2025-09-09 07:34:47 - Fetching paged courses with optional search filter
+2025-09-09 07:35:24 - Deleting student with Id 1, HardDelete = False
+2025-09-09 07:35:24 - Saving changes to the database via UnitOfWork
+2025-09-09 07:35:38 - GetPagedStudentsAsync called
+2025-09-09 07:43:13 - Saving changes to the database via UnitOfWork
+2025-09-09 08:31:44 - Fetching paged courses with optional search filter
+2025-09-09 08:34:22 - Fetching paged courses with optional search filter
+2025-09-09 08:39:28 - Fetching paged courses with optional search filter
+2025-09-09 08:44:03 - Fetching paged courses with optional search filter
+2025-09-09 09:14:56 - GetPagedStudentsAsync called
+2025-09-09 09:15:14 - GetPagedStudentsAsync called
+2025-09-09 09:18:23 - Fetching paged courses with optional search filter
+2025-09-09 10:30:51 - Fetching paged courses with optional search filter
+2025-09-09 10:33:11 - Fetching paged courses with optional search filter
+2025-09-09 10:33:36 - Fetching paged courses with optional search filter
+2025-09-09 10:33:50 - Fetching paged courses with optional search filter
+2025-09-09 10:34:08 - Fetching paged courses with optional search filter
+2025-09-09 10:34:08 - Filtering courses with search term: ""
+2025-09-09 10:34:48 - Creating new course: CSE
+2025-09-09 10:35:08 - Fetching paged courses with optional search filter
+2025-09-09 10:35:48 - Fetching paged courses with optional search filter
+2025-09-09 10:36:42 - Saving changes to the database via UnitOfWork
+2025-09-09 10:37:26 - Fetching paged courses with optional search filter
+2025-09-09 10:37:46 - Fetching paged courses with optional search filter
+2025-09-09 10:37:46 - Filtering courses with search term: hunt
+2025-09-09 10:38:19 - Fetching paged courses with optional search filter
+2025-09-09 10:38:33 - Fetching paged courses with optional search filter
+2025-09-09 10:38:33 - Filtering courses with search term: George
